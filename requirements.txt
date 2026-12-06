@@ -1,0 +1,8 @@
+numpy
+opencv-python
+matplotlib
+scipy
+torch
+torchvision
+ultralytics
+streamlit
